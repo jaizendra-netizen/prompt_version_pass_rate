@@ -1,0 +1,10 @@
+{
+  "name": "promptversionpassrate",
+  "description": "Elixir library and Mix task: pass rate with a 95 percent Wilson range per prompt version from a CSV of test cases, compared with a baseline version.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
